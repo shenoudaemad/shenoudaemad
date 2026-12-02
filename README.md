@@ -4,7 +4,10 @@ I build AI-powered web apps. Based in Alexandria, Egypt.
 
 ## Featured project
 
-**[Modrek (مدرك)](https://github.com/shenoudaemad/modrek)** is an Arabic-first AI chat web app in a single HTML file: chat, image generation, code runner and MCP support. Bring your own API key.
+**[Modrek (مدرك)](https://shenoudaemad.github.io/modrek/)** is an Arabic-first AI chat web app in a single HTML file: chat, image generation, code runner and MCP support. Free, no sign-up.
+
+**Try it live: https://shenoudaemad.github.io/modrek/**  
+Source code: https://github.com/shenoudaemad/modrek
 
 ## More
 
