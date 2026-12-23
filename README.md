@@ -2,7 +2,7 @@
 
 # شنودة عماد
 
-ببني أدوات برمجية بتنافس أدوات موجودة في السوق، وكل أداة معاها سكربت تحقق بيقارن نتايجها بأداة مرجعية وبيقيس الفرق. من الإسكندرية، مصر.
+ببني أدوات برمجية بتنافس أدوات الناس بتعتمد عليها فعلًا — بعضها مقفول المصدر وبعضها مفتوح — وكل أداة معاها سكربت تحقق بيقارن نتايجها بأداة مرجعية وبيقيس الفرق. من الإسكندرية، مصر.
 
 ## أقوى ٦ مشاريع
 
@@ -28,7 +28,7 @@
 [الريبو](https://github.com/shenoudaemad/barq) · [الإصدار](https://github.com/shenoudaemad/barq/releases/tag/v0.1.0)
 
 ### سَنَد · sanad
-بديل GNU Make بيقرر إعادة البناء من hash المحتوى مش من التواريخ: بيقرا نفس الـMakefile، و`touch` مش بيعمل حاجة.
+بديل GNU Make (أداة مفتوحة المصدر ومعروفة، GPLv3) بيقرر إعادة البناء من hash المحتوى مش من التواريخ: بيقرا نفس الـMakefile، و`touch` مش بيعمل حاجة.
 
 <img width="760" src="https://raw.githubusercontent.com/shenoudaemad/sanad/main/screenshots/04b-sanad-parallel.png" alt="sanad parallel build output">
 
@@ -48,6 +48,10 @@
 
 [الريبو](https://github.com/shenoudaemad/nvscope) · [الإصدار](https://github.com/shenoudaemad/nvscope/releases)
 
+## مين اللي بنافسه بالظبط
+
+Process Explorer وEvent Viewer وEverything أدوات **مقفولة المصدر**. GNU Make **مفتوح المصدر** (GPLv3) وده مكتوب في README بتاع sanad نفسه — الميزة هناك إن القرار بالـhash مش بالتاريخ، مش إن الأداة التانية مقفولة. nvscope مش بديل لبرنامج: هو بيوفر البحث اليدوي في ملاحظات إصدارات درايفرات NVIDIA. Updraft بيقف ضد Windows Voice Access.
+
 ## إزاي بتتأكد إن الأرقام صح
 
 كل أداة فوق معاها سكربت تحقق (`verify.py` أو نظيره) بيشغّل الأداء الحقيقية جنب أداة مرجعية في نفس اللحظة، وبيطبع الرقمين مع بعض ويسجّل الفرق. وكل README فيه قسم «الحدود الصادقة» بيقول بالظبط إيه اللي مش شغال وإيه اللي اتجرّب على كام ملف.
@@ -66,7 +70,7 @@
 
 # Shenouda Emad (English)
 
-I build software tools that compete with tools already on the market, and every tool ships with a verification script that runs it next to a reference tool and prints the difference. Based in Alexandria, Egypt.
+I build software tools that compete with tools people already rely on - some closed source, some open. Every tool ships with a verification script that runs it next to a reference tool and prints the difference. Based in Alexandria, Egypt.
 
 ## Six strongest projects
 
@@ -76,11 +80,15 @@ I build software tools that compete with tools already on the market, and every 
 
 **barq** - instant file-name search: one compressed index, a CLI and a local web UI. 200,000 files indexed in 0.35 s, a search answered in 0.14 ms. [repo](https://github.com/shenoudaemad/barq) · [release](https://github.com/shenoudaemad/barq/releases/tag/v0.1.0)
 
-**sanad** - a drop-in replacement for GNU Make that decides what to rebuild from content hashes instead of timestamps. It reads your existing Makefile; `touch` does nothing. [repo](https://github.com/shenoudaemad/sanad) · [release](https://github.com/shenoudaemad/sanad/releases)
+**sanad** - a drop-in replacement for GNU Make (open source, GPLv3, and the README says so) that decides what to rebuild from content hashes instead of timestamps. It reads your existing Makefile; `touch` does nothing. [repo](https://github.com/shenoudaemad/sanad) · [release](https://github.com/shenoudaemad/sanad/releases)
 
 **Updraft** - a voice agent that understands Arabic and English, running on Windows and Android from one on-device brain: no model, no API key, no telemetry. [repo](https://github.com/shenoudaemad/updraft)
 
 **nvscope** - an independent support index for NVIDIA drivers: which releases support which GPU, and when a card lost support. It reads the official NVIDIA driver packages themselves. [repo](https://github.com/shenoudaemad/nvscope) · [release](https://github.com/shenoudaemad/nvscope/releases)
+
+## Who each tool is measured against
+
+Process Explorer, Event Viewer and Everything are **closed source**. GNU Make is **open source** (GPLv3) and sanad's README says so - the advantage there is hash-based rebuild decisions, not the other tool's licence. nvscope is not a replacement for a program: it saves the manual search through NVIDIA driver release notes. Updraft stands against Windows Voice Access.
 
 ## How the numbers are checked
 
