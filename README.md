@@ -1,21 +1,56 @@
 ![Shenouda Emad](hero.png)
 
-<div dir="rtl">
-
 # شنودة عماد
 
-ببني أدوات عربية الأول، ومشاريع بيانات مفتوحة بتقيس حاجات محدش قاسها. من الإسكندرية، مصر.
+ببني أدوات برمجية بتنافس أدوات موجودة في السوق، وكل أداة معاها سكربت تحقق بيقارن نتايجها بأداة مرجعية وبيقيس الفرق. من الإسكندرية، مصر.
 
-## أقوى المشاريع
+## أقوى ٦ مشاريع
 
-| المشروع | بيعمل إيه | جرّبه |
-|---|---|---|
-| **مَزلقان** Mazleqan | مصر مش بتنشر حصر لمزلقانات السكة الحديد، فالمشروع بيبنيه من خرائط مفتوحة: 4,447 مزلقان و5,209 كم خط رئيسي، ولكل مزلقان تحليل للرؤية والهندسة والتعرّض. | [الريبو](https://github.com/shenoudaemad/mazleqan) · [الإصدار](https://github.com/shenoudaemad/mazleqan/releases) |
-| **مُدرِك** Modrek | مساعد ذكاء اصطناعي بيتكلم مصري: محادثة، صور، تشغيل كود، ومشاريع كاملة. مجاني ومن غير تسجيل. | [modrek.pages.dev](https://modrek.pages.dev) · [الريبو](https://github.com/shenoudaemad/modrek) |
-| **orbital-blindspot** | مناورة قمر صناعي غير معلنة بتفضل مستخبية في البيانات العامة قد إيه؟ قياس مقابل العناصر التشغيلية الحقيقية، وأثره على فحص التصادمات. | [الريبو](https://github.com/shenoudaemad/orbital-blindspot) · [الإصدار](https://github.com/shenoudaemad/orbital-blindspot/releases) |
-| **outage-blindspot** | محطة كهرباء بتعلن إنها هترجع في وقت معين. الوقت ده بيطلع غلط قد إيه، وإمتى بترجع فعلاً؟ | [الريبو](https://github.com/shenoudaemad/outage-blindspot) |
+### مِرْصاد · mirsad
+بديل مفتوح لـ Process Explorer بتاعة Sysinternals على لينكس: شجرة عمليات لايف، وكل file descriptor وsocket لكل عملية.
 
-كل مشروع فيهم فيه README بالعربي والإنجليزي، ونسخة مضغوطة تشتغل أوفلاين من غير أي مفاتيح.
+![mirsad live process tree](https://raw.githubusercontent.com/shenoudaemad/mirsad/main/assets/mirsad-tree.png)
+
+[الريبو](https://github.com/shenoudaemad/mirsad) · [الإصدار](https://github.com/shenoudaemad/mirsad/releases/tag/v1.0.0)
+
+### سِجِل · sijil
+قارئ سجلات أحداث ويندوز (`.evtx`) بيشتغل على أي نظام: EventID وChannel وProvider وEventData بقيمهم، من غير ويندوز ومن غير تسجيل.
+
+![sijil report with event fields](https://raw.githubusercontent.com/shenoudaemad/sijil/main/assets/sijil-report-top.png)
+
+[الريبو](https://github.com/shenoudaemad/sijil) · [الإصدار](https://github.com/shenoudaemad/sijil/releases/tag/v1.1.0)
+
+### barq
+بحث فوري في أسماء الملفات: فهرس مضغوط، سطر أوامر وواجهة ويب محلية. ٢٠٠ ألف ملف اتفحصوا واتفهرسوا في ٠.٣٥ ثانية، والبحث ٠.١٤ مللي ثانية.
+
+![barq web UI with search results](https://raw.githubusercontent.com/shenoudaemad/barq/main/assets/barq-ui.png)
+
+[الريبو](https://github.com/shenoudaemad/barq) · [الإصدار](https://github.com/shenoudaemad/barq/releases/tag/v0.1.0)
+
+### سَنَد · sanad
+بديل GNU Make بيقرر إعادة البناء من hash المحتوى مش من التواريخ: بيقرا نفس الـMakefile، و`touch` مش بيعمل حاجة.
+
+![sanad parallel build output](https://raw.githubusercontent.com/shenoudaemad/sanad/main/screenshots/04b-sanad-parallel.png)
+
+[الريبو](https://github.com/shenoudaemad/sanad) · [الإصدار](https://github.com/shenoudaemad/sanad/releases)
+
+### Updraft
+وكيل صوتي بيفهم عربي وإنجليزي، بيشتغل على ويندوز وأندرويد من عقل واحد على الجهاز — من غير موديل ولا مفتاح API ولا تتبّع.
+
+![updraft Arabic command and plan](https://raw.githubusercontent.com/shenoudaemad/updraft/main/assets/updraft-plan.png)
+
+[الريبو](https://github.com/shenoudaemad/updraft)
+
+### nvscope
+فهرس مستقل لدعم كروت الشاشة في درايفرات NVIDIA: أنهي إصدار بيدعم أنهي كارت، وإمتى الكارت خرج من الدعم. بيقرا حزم NVIDIA الرسمية نفسها.
+
+![nvscope CLI showing a card losing support](https://raw.githubusercontent.com/shenoudaemad/nvscope/main/assets/nvscope-cli.png)
+
+[الريبو](https://github.com/shenoudaemad/nvscope) · [الإصدار](https://github.com/shenoudaemad/nvscope/releases)
+
+## إزاي بتتأكد إن الأرقام صح
+
+كل أداة فوق معاها سكربت تحقق (`verify.py` أو نظيره) بيشغّل الأداء الحقيقية جنب أداة مرجعية في نفس اللحظة، وبيطبع الرقمين مع بعض ويسجّل الفرق. وكل README فيه قسم «الحدود الصادقة» بيقول بالظبط إيه اللي مش شغال وإيه اللي اتجرّب على كام ملف.
 
 ## مشاريع تعلّم من الصفر
 
@@ -23,29 +58,33 @@
 
 [K-means](https://github.com/shenoudaemad/kmeans-image-lab) · [شجرة قرار وغابة عشوائية](https://github.com/shenoudaemad/random-forest-scratch) · [Naive Bayes وTF-IDF](https://github.com/shenoudaemad/news-nlp-classifier) · [Holt-Winters وكشف الشذوذ](https://github.com/shenoudaemad/time-series-lab) · [Eigenfaces](https://github.com/shenoudaemad/eigenfaces-recognition) · [توصية بالأفلام](https://github.com/shenoudaemad/movielens-recommender) · [CNN على MNIST](https://github.com/shenoudaemad/mnist-cnn-numpy) · [YOLOv8n ONNX من غير ultralytics](https://github.com/shenoudaemad/yolov8n-onnx-detector) · [كشف حارات الطريق](https://github.com/shenoudaemad/lane-detection-cv) · [Q-learning على Snake](https://github.com/shenoudaemad/snake-qlearning)
 
-## تواصل
+## مشاريع بيانات مفتوحة
 
-- مُدرِك: <https://modrek.pages.dev>
-- بوت تيليجرام: <https://t.me/Modrek1bot>
-
-</div>
+[مَزلقان](https://github.com/shenoudaemad/mazleqan) — حصر مزلقانات السكة الحديد في مصر من خرائط مفتوحة · [مُدرِك](https://modrek.pages.dev) — مساعد ذكاء اصطناعي بيتكلم مصري
 
 ---
 
 # Shenouda Emad (English)
 
-I build Arabic-first software and open-data projects that measure things nobody has measured. Based in Alexandria, Egypt.
+I build software tools that compete with tools already on the market, and every tool ships with a verification script that runs it next to a reference tool and prints the difference. Based in Alexandria, Egypt.
 
-## Strongest projects
+## Six strongest projects
 
-| Project | What it does | Try it |
-|---|---|---|
-| **Mazleqan** | Egypt publishes no inventory of its level crossings, so this rebuilds one from open map data: 4,447 crossings and 5,209 km of main line, each profiled for sight, geometry and exposure. | [repo](https://github.com/shenoudaemad/mazleqan) · [release](https://github.com/shenoudaemad/mazleqan/releases) |
-| **Modrek** | An Arabic-first AI assistant that speaks Egyptian Arabic: chat, images, code execution, whole projects. Free, no sign-up. | [modrek.pages.dev](https://modrek.pages.dev) · [repo](https://github.com/shenoudaemad/modrek) |
-| **orbital-blindspot** | How long does an unannounced satellite maneuver stay invisible in public orbital data? Measured against real operator ephemerides, and priced in conjunction screening. | [repo](https://github.com/shenoudaemad/orbital-blindspot) · [release](https://github.com/shenoudaemad/orbital-blindspot/releases) |
-| **outage-blindspot** | A power plant declares when it will return. How wrong is that number, and when does it really come back? | [repo](https://github.com/shenoudaemad/outage-blindspot) |
+**mirsad** - an open replacement for Sysinternals Process Explorer on Linux: a live process tree, and every file descriptor and socket each process holds. [repo](https://github.com/shenoudaemad/mirsad) · [release](https://github.com/shenoudaemad/mirsad/releases/tag/v1.0.0)
 
-Each one has an Arabic and an English README, and an offline zip you can run without a single API key.
+**sijil** - a reader for Windows event logs (`.evtx`) that runs anywhere: EventID, Channel, Provider and EventData with their real values, no Windows, no sign-in. [repo](https://github.com/shenoudaemad/sijil) · [release](https://github.com/shenoudaemad/sijil/releases/tag/v1.1.0)
+
+**barq** - instant file-name search: one compressed index, a CLI and a local web UI. 200,000 files indexed in 0.35 s, a search answered in 0.14 ms. [repo](https://github.com/shenoudaemad/barq) · [release](https://github.com/shenoudaemad/barq/releases/tag/v0.1.0)
+
+**sanad** - a drop-in replacement for GNU Make that decides what to rebuild from content hashes instead of timestamps. It reads your existing Makefile; `touch` does nothing. [repo](https://github.com/shenoudaemad/sanad) · [release](https://github.com/shenoudaemad/sanad/releases)
+
+**Updraft** - a voice agent that understands Arabic and English, running on Windows and Android from one on-device brain: no model, no API key, no telemetry. [repo](https://github.com/shenoudaemad/updraft)
+
+**nvscope** - an independent support index for NVIDIA drivers: which releases support which GPU, and when a card lost support. It reads the official NVIDIA driver packages themselves. [repo](https://github.com/shenoudaemad/nvscope) · [release](https://github.com/shenoudaemad/nvscope/releases)
+
+## How the numbers are checked
+
+Every tool above ships a verification script that runs it next to a reference tool in the same moment, prints both numbers, and records the difference. Every README has an "honest limits" section that says exactly what does not work and how many files were tested.
 
 ## Built from scratch
 
@@ -53,7 +92,6 @@ Algorithms written in plain NumPy, benchmarked against the established libraries
 
 [K-means](https://github.com/shenoudaemad/kmeans-image-lab) · [decision trees and random forest](https://github.com/shenoudaemad/random-forest-scratch) · [Naive Bayes and TF-IDF](https://github.com/shenoudaemad/news-nlp-classifier) · [Holt-Winters and anomaly detection](https://github.com/shenoudaemad/time-series-lab) · [eigenfaces](https://github.com/shenoudaemad/eigenfaces-recognition) · [movie recommender](https://github.com/shenoudaemad/movielens-recommender) · [CNN on MNIST](https://github.com/shenoudaemad/mnist-cnn-numpy) · [YOLOv8n ONNX without ultralytics](https://github.com/shenoudaemad/yolov8n-onnx-detector) · [lane detection](https://github.com/shenoudaemad/lane-detection-cv) · [Q-learning on Snake](https://github.com/shenoudaemad/snake-qlearning)
 
-## Elsewhere
+## Open data
 
-- Modrek: <https://modrek.pages.dev>
-- Telegram bot: <https://t.me/Modrek1bot>
+[Mazleqan](https://github.com/shenoudaemad/mazleqan) - Egypt's railway level crossings, rebuilt from open map data · [Modrek](https://modrek.pages.dev) - an Arabic-first AI assistant
