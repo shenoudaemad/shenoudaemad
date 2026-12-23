@@ -9,42 +9,42 @@
 ### مِرْصاد · mirsad
 بديل مفتوح لـ Process Explorer بتاعة Sysinternals على لينكس: شجرة عمليات لايف، وكل file descriptor وsocket لكل عملية.
 
-![mirsad live process tree](https://raw.githubusercontent.com/shenoudaemad/mirsad/main/assets/mirsad-tree.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/mirsad/main/assets/mirsad-tree.png" alt="mirsad live process tree">
 
 [الريبو](https://github.com/shenoudaemad/mirsad) · [الإصدار](https://github.com/shenoudaemad/mirsad/releases/tag/v1.0.0)
 
 ### سِجِل · sijil
 قارئ سجلات أحداث ويندوز (`.evtx`) بيشتغل على أي نظام: EventID وChannel وProvider وEventData بقيمهم، من غير ويندوز ومن غير تسجيل.
 
-![sijil report with event fields](https://raw.githubusercontent.com/shenoudaemad/sijil/main/assets/sijil-report-top.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/sijil/main/assets/sijil-report-top.png" alt="sijil report with event fields">
 
 [الريبو](https://github.com/shenoudaemad/sijil) · [الإصدار](https://github.com/shenoudaemad/sijil/releases/tag/v1.1.0)
 
 ### barq
 بحث فوري في أسماء الملفات: فهرس مضغوط، سطر أوامر وواجهة ويب محلية. ٢٠٠ ألف ملف اتفحصوا واتفهرسوا في ٠.٣٥ ثانية، والبحث ٠.١٤ مللي ثانية.
 
-![barq web UI with search results](https://raw.githubusercontent.com/shenoudaemad/barq/main/assets/barq-ui.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/barq/main/assets/barq-ui.png" alt="barq web UI with search results">
 
 [الريبو](https://github.com/shenoudaemad/barq) · [الإصدار](https://github.com/shenoudaemad/barq/releases/tag/v0.1.0)
 
 ### سَنَد · sanad
 بديل GNU Make بيقرر إعادة البناء من hash المحتوى مش من التواريخ: بيقرا نفس الـMakefile، و`touch` مش بيعمل حاجة.
 
-![sanad parallel build output](https://raw.githubusercontent.com/shenoudaemad/sanad/main/screenshots/04b-sanad-parallel.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/sanad/main/screenshots/04b-sanad-parallel.png" alt="sanad parallel build output">
 
 [الريبو](https://github.com/shenoudaemad/sanad) · [الإصدار](https://github.com/shenoudaemad/sanad/releases)
 
 ### Updraft
 وكيل صوتي بيفهم عربي وإنجليزي، بيشتغل على ويندوز وأندرويد من عقل واحد على الجهاز — من غير موديل ولا مفتاح API ولا تتبّع.
 
-![updraft Arabic command and plan](https://raw.githubusercontent.com/shenoudaemad/updraft/main/assets/updraft-plan.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/updraft/main/assets/updraft-plan.png" alt="updraft Arabic command and plan">
 
 [الريبو](https://github.com/shenoudaemad/updraft)
 
 ### nvscope
 فهرس مستقل لدعم كروت الشاشة في درايفرات NVIDIA: أنهي إصدار بيدعم أنهي كارت، وإمتى الكارت خرج من الدعم. بيقرا حزم NVIDIA الرسمية نفسها.
 
-![nvscope CLI showing a card losing support](https://raw.githubusercontent.com/shenoudaemad/nvscope/main/assets/nvscope-cli.png)
+<img width="760" src="https://raw.githubusercontent.com/shenoudaemad/nvscope/main/assets/nvscope-cli.png" alt="nvscope CLI showing a card losing support">
 
 [الريبو](https://github.com/shenoudaemad/nvscope) · [الإصدار](https://github.com/shenoudaemad/nvscope/releases)
 
